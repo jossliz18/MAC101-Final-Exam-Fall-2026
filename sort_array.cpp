@@ -70,7 +70,7 @@ int main()
   
 cout << "Array after sorting:" << endl;
 
-    for (int i = 0; i < 20; i++)
+    for (int i = 0; i < 99; i++)
     {
         cout << numbers[i] << " ";
     }
