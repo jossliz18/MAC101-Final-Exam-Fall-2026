@@ -2,8 +2,8 @@
  * CS101 Final Exam - File 1: sort_array.cpp
  * The Logic Test: Sorting an Array
  *
- * Student Name: ________________________
- * Date: ________________________
+ * Student Name: Joselyn Perez
+ * Date: 12/17/2026
  *
  * OBJECTIVE:
  * Write a program that sorts an array of 100 integers in ascending order.
@@ -43,33 +43,39 @@ int main()
       28, 90, 55, 17, 79, 4, 64, 2, 53, 60};
 
   // TODO: Display the array BEFORE sorting
-  cout << "Array before sorting:" << endl;
-  // Hint: Use a loop to print the first 10-20 elements from the numbers array
-  // Example approach: for(int i = 0; i < 10; i++) { cout << numbers[i] << " "; }
+   cout << "Array before sorting:" << endl;
 
-  // TODO: Implement your sorting algorithm here
-  // BUBBLE SORT APPROACH:
-  // - Outer loop: goes through the array multiple times (think: how many passes do you need?)
-  // - Inner loop: compares adjacent elements (compare each pair in the array)
-  // - If elements are in wrong order, swap them
-  //
-  // THINK ABOUT:
-  // - What condition determines if two numbers are in the "wrong order"?
-  // - How do you compare element at position j with element at position j+1?
-  // - What three steps are needed to swap two values? (Hint: you need a temporary variable)
-  //
-  // STRUCTURE HINT:
-  // for(outer loop - controls how many times we pass through) {
-  //     for(inner loop - goes through comparing adjacent pairs) {
-  //         if(need to swap?) {
-  //             // perform the swap using a temp variable
-  //         }
-  //     }
-  // }
+    for (int i = 0; i < 20; i++)
+    {
+        cout << numbers[i] << " ";
+    }
 
-  // TODO: Display the array AFTER sorting
-  cout << "\nArray after sorting:" << endl;
-  // Hint: Print the first 10-20 elements to verify they're now in order (should be 1, 2, 3, ...)
+    cout << endl;
 
-  return 0;
+  // Sort
+    for (int i = 0; i < 99; i++)
+    {
+        for (int j = 0; j < 99 - i; j++)
+        {
+            if (numbers[j] > numbers[j + 1])
+            {
+                int temp = numbers[j];
+                numbers[j] = numbers[j + 1];
+                numbers[j + 1] = temp;
+            }
+        }
+    }
+
+   // Display array after sorting
+  
+cout << "Array after sorting:" << endl;
+
+    for (int i = 0; i < 20; i++)
+    {
+        cout << numbers[i] << " ";
+    }
+
+    cout << endl;
+
+    return 0;
 }
