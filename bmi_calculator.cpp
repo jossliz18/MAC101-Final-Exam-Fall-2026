@@ -2,8 +2,8 @@
  * CS101 Final Exam - File 2: bmi_calculator.cpp
  * The Tool Test: BMI Calculator
  *
- * Student Name: ________________________
- * Date: ________________________
+ * Student Name: Joselyn Perez
+ * Date: 12/17/2026
  *
  * OBJECTIVE:
  * Create an interactive program that calculates a user's Body Mass Index (BMI).
@@ -35,44 +35,57 @@
 #include <iostream>
 using namespace std;
 
+
+#include <iostream>
+using namespace std;
+
 int main()
 {
-  // TODO: Declare variables for weight, height, and BMI
-  // Use 'double' so you can handle decimal values
-  // Hint: You'll need three double variables
 
-  // TODO: Greet the user and explain what the program does
-  cout << "Welcome to the BMI Calculator!" << endl;
-  cout << "This program will calculate your Body Mass Index." << endl;
-  cout << endl;
+    double weight;
+    double height;
+    double bmi;
 
-  // TODO: Ask for the user's weight in kilograms
-  // Hint: Use cout to ask the question, then cin to store the answer in your weight variable
 
-  // TODO: Ask for the user's height in meters
-  // Hint: Same pattern as weight - ask with cout, capture with cin
+    cout << "Welcome to the BMI Calculator!" << endl;
+    cout << "This program will calculate your Body Mass Index." << endl;
+    cout << endl;
 
-  // TODO: Calculate the BMI
-  // Formula: BMI = weight / (height × height)
-  // Hint: Divide weight by height squared. Remember to use * for multiplication in C++
 
-  // TODO: Display the result
-  // Hint: Use cout to display a message and the bmi variable
+    cout << "Enter your weight in kilograms: " << endl;
+    cin >> weight;
 
-  // BONUS TODO: Add if-else statements to tell the user their BMI category
-  // THINK ABOUT:
-  // - You need to check the bmi value against the category thresholds
-  // - Use if, else if, and else to handle the different ranges
-  // - Start with the lowest threshold (< 18.5) and work your way up
-  //
-  // STRUCTURE HINT:
-  // if(bmi is less than first threshold) {
-  //     tell user first category
-  // } else if(bmi is less than second threshold) {
-  //     tell user second category
-  // } ... continue for all categories
 
-  cout << "\nThank you for using the BMI Calculator!" << endl;
+    cout << "Enter your height in meters: " << endl;
+    cin >> height;
 
-  return 0;
+
+    bmi = weight / (height * height);
+
+
+    cout << "Your BMI is: " << bmi << endl;
+
+
+    if (bmi < 18.5)
+    {
+        cout << "Category: Underweight" << endl;
+    }
+    else if (bmi < 25)
+    {
+        cout << "Category: Normal weight" << endl;
+    }
+    else if (bmi < 30)
+    {
+        cout << "Category: Overweight" << endl;
+    }
+    else
+    {
+        cout << "Category: Obese" << endl;
+    }
+
+    cout << "\nThank you for using the BMI Calculator!" << endl;
+
+    return 0;
+    
 }
+
